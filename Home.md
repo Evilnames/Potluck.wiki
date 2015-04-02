@@ -25,3 +25,6 @@ Pot Luck App
 
 anyone can start a pot luck event
 anyone can add / remove their own food
+
+
+work on table relationships?
